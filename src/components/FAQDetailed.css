@@ -1,43 +1,89 @@
+/* FAQ Detailed - Responsive Modern Styling */
+
 .faq-detailed-container {
-    padding: 40px;
-    max-width: 800px;
-    margin: 0 auto;
-  }
-  
-  .faq-detailed-title {
-    font-size: 2rem;
-    text-align: center;
-    margin-bottom: 20px;
-  }
-  
+  max-width: 900px;
+  margin: 40px auto;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  font-family: "Inter", Arial, sans-serif;
+  color: #222;
+  line-height: 1.7;
+}
+
+/* Title */
+.faq-detailed-title {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #007bff;
+}
+
+/* FAQ Item Layout */
+.faq-detailed-item {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #d6d6d6;
+  padding: 18px 22px;
+  cursor: pointer;
+  margin-bottom: 15px;
+  transition: all 0.35s ease;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.faq-detailed-item:hover {
+  background: #f4f9ff;
+  transform: translateY(-2px);
+}
+
+.faq-detailed-item.active {
+  background: #e9f5ff;
+  border-color: #007bff;
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.25);
+}
+
+/* Question Row */
+.faq-detailed-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: clamp(1.1rem, 2.5vw, 1.3rem);
+  font-weight: 600;
+  color: #222;
+}
+
+/* Toggle Icon */
+.faq-detailed-toggle-icon {
+  font-size: clamp(1.3rem, 2.4vw, 1.7rem);
+  color: #007bff;
+  transition: transform 0.3s ease;
+}
+
+.faq-detailed-item.active .faq-detailed-toggle-icon {
+  transform: rotate(45deg);
+}
+
+/* Answer */
+.faq-detailed-answer {
+  margin-top: 12px;
+  font-size: clamp(0.95rem, 2vw, 1.1rem);
+  color: #444;
+  line-height: 1.65;
+  animation: fadeIn 0.3s ease;
+}
+
+/* Fade Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Extra small mobile adjustments */
+@media (max-width: 360px) {
   .faq-detailed-item {
-    background: #f9f9f9;
-    border: 1px solid #ddd;
-    border-radius: 5px;
-    padding: 15px;
-    margin-bottom: 10px;
-    cursor: pointer;
-    transition: background 0.3s ease;
+    padding: 14px 16px;
   }
-  
-  .faq-detailed-item.active {
-    background: #eef6ff;
-  }
-  
-  .faq-detailed-question {
-    font-size: 1.2rem;
-    display: flex;
-    justify-content: space-between;
-  }
-  
+
   .faq-detailed-answer {
-    margin-top: 10px;
-    font-size: 1rem;
-    color: #555;
+    font-size: 0.9rem;
   }
-  
-  .faq-detailed-toggle-icon {
-    font-size: 1.5rem;
-    color: #007bff;
-  }
-  
+}

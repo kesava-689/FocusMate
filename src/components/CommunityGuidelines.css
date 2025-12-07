@@ -1,34 +1,119 @@
+/* MAIN PAGE LAYOUT */
 .community-guidelines {
-    padding: 20px;
-    font-family: Arial, sans-serif;
-    color: #333;
-    line-height: 1.6;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: "Inter", Arial, sans-serif;
+  color: #222;
+  line-height: 1.7;
 }
 
+/* HEADER */
 .guidelines-header {
-    text-align: center;
-    margin-bottom: 20px;
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 50px 25px;
+  background: linear-gradient(135deg, #4f93f3, #1a62d6);
+  color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
 }
 
 .guidelines-header h1 {
-    font-size: 2rem;
-    color: #0073e6;
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
 }
 
+.guidelines-header p {
+  font-size: 20px;
+  opacity: 0.95;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* SECTION CARDS */
 .guidelines-section {
-    margin-bottom: 20px;
+  background: #f5faff;
+  border-radius: 16px;
+  padding: 32px 28px;
+  margin-bottom: 28px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.guidelines-section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 86, 179, 0.15);
 }
 
 .guidelines-section h2 {
-    font-size: 1.5rem;
-    color: #005bb5;
-    margin-bottom: 10px;
+  font-size: 28px;
+  font-weight: 600;
+  color: #0b3d91;
+  margin-bottom: 18px;
+  border-left: 5px solid #1a62d6;
+  padding-left: 12px;
 }
 
-.guidelines-section ul, .guidelines-section ol {
-    margin: 10px 0 10px 20px;
+/* LISTS */
+.guidelines-section ul,
+.guidelines-section ol {
+  margin-top: 12px;
+  padding-left: 25px;
+  font-size: 18px;
 }
 
 .guidelines-section li {
-    margin-bottom: 10px;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+/* HIGHLIGHTED LABELS */
+.guidelines-section strong {
+  color: #0a4ebe;
+  font-weight: 700;
+}
+
+/* RESPONSIVENESS */
+@media (max-width: 768px) {
+  .guidelines-header {
+    padding: 35px 15px;
+  }
+
+  .guidelines-header h1 {
+    font-size: 32px;
+  }
+
+  .guidelines-header p {
+    font-size: 17px;
+  }
+
+  .guidelines-section {
+    padding: 22px;
+  }
+
+  .guidelines-section h2 {
+    font-size: 22px;
+  }
+
+  .guidelines-section ul,
+  .guidelines-section ol {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .community-guidelines {
+    padding: 0 12px;
+  }
+
+  .guidelines-header h1 {
+    font-size: 28px;
+  }
+
+  .guidelines-section {
+    padding: 18px;
+  }
 }

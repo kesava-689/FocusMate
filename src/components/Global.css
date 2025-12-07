@@ -1,10 +1,14 @@
+/* Prevent horizontal scroll */
+html, body {
+  overflow-x: hidden;
+}
+
 .global {
     display: flex;
     margin-top: 4rem;
     justify-content: center;
     align-items: center;
     padding: 40px 20px;
-    background-color: #f7faff;
 }
 
 .global-container {
@@ -82,8 +86,7 @@
     width: 120px;
     height: 120px;
     border: 3px solid #fff;
-    border-radius: 50%;
-    background-color: #f7faff;
+    border-radius: 3rem;
     animation: logoBounce 1.5s infinite;
 }
 

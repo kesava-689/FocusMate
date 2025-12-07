@@ -1,39 +1,86 @@
 .virtual-coworking-container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    background-color: #f0f8ff;
-    height: 308px;
-    text-align: center;
-    padding: 30px;
-  }
-  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: auto; /* Make height flexible for smaller screens */
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.heading {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #0078d4;
+  margin-bottom: 20px;
+}
+
+.subheading {
+  font-size: 1.25rem;
+  color: #333;
+  margin-bottom: 30px;
+  max-width: 600px;
+}
+
+/* Button */
+.join-button {
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  color: white;
+  background-color: #0078d4;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.join-button:hover {
+  background-color: #005fa3;
+}
+
+/* Responsive Styles */
+@media (max-width: 992px) {
   .heading {
-    font-size: 2.5rem;
-    font-weight: bold;
-    color: #0078d4;
+    font-size: 2.2rem;
+  }
+
+  .subheading {
+    font-size: 1.15rem;
+  }
+
+  .join-button {
+    font-size: 1rem;
+    padding: 10px 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .heading {
+    font-size: 2rem;
+  }
+
+  .subheading {
+    font-size: 1.05rem;
     margin-bottom: 20px;
   }
-  
-  .subheading {
-    font-size: 1.25rem;
-    color: #333;
-    margin-bottom: 30px;
-  }
-  
+
   .join-button {
-    padding: 12px 30px;
-    font-size: 1.1rem;
-    color: white;
-    background-color: #0078d4;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
+    width: 100%;
+    padding: 12px;
   }
-  
-  .join-button:hover {
-    background-color: #005fa3;
+}
+
+@media (max-width: 480px) {
+  .heading {
+    font-size: 1.7rem;
   }
-  
+
+  .subheading {
+    font-size: 0.95rem;
+  }
+
+  .join-button {
+    font-size: 0.95rem;
+    padding: 10px;
+  }
+}
